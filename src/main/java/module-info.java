@@ -4,6 +4,8 @@ module com.xoslu.tech.productsmanagementjavafx {
     requires java.sql;
     requires static lombok;
     requires jbcrypt;
+    requires jdk.jshell;
+    requires TrayNotification;
 
 
     opens com.xoslu.tech.productsmanagementjavafx to javafx.fxml;

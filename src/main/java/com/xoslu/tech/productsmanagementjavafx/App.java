@@ -1,5 +1,8 @@
 package com.xoslu.tech.productsmanagementjavafx;
 
+import com.xoslu.tech.productsmanagementjavafx.entities.User;
+import com.xoslu.tech.productsmanagementjavafx.services.UserService;
+import com.xoslu.tech.productsmanagementjavafx.services.impl.UserServiceImpl;
 import javafx.application.Application;
 import javafx.fxml.FXMLLoader;
 import javafx.scene.Parent;
@@ -17,6 +20,13 @@ public class App extends Application {
     }
 
     public static void main(String[] args) {
+        /*UserService userService = new UserServiceImpl();
+        User user = new User();
+        user.setUsername("user");
+        user.setPassword("passer");
+        user.setFirstName("Mohamed");
+        user.setLastName("SARR");
+        userService.createUser(user);*/
         launch();
     }
 }
